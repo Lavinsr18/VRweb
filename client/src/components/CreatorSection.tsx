@@ -16,7 +16,7 @@ export default function CreatorSection() {
           transition={{ duration: 0.8 }}
         >
           <h2 className="text-4xl md:text-6xl font-display font-bold mb-6">
-            Jane Wilson, <br />
+            Lavinsh Rathore, <br />
             <span className="bg-clip-text text-transparent bg-gradient-to-r from-secondary to-pink-500">
               Gaming Creator
             </span>

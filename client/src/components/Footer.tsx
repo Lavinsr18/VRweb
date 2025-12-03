@@ -60,7 +60,7 @@ export default function Footer() {
         </div>
 
         <div className="border-t border-white/5 pt-8 text-center text-gray-600 text-sm">
-          <p>&copy; 2025 HoloGaze VR. All rights reserved.</p>
+          <p>&copy; 2025 HoloGaze VR. All rights reserved. | Design & Developed By Mr. Lavinsh Rathore</p>
         </div>
       </div>
     </footer>
